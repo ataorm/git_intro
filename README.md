@@ -1,2 +1,1 @@
 Arianne Taormina
-23
